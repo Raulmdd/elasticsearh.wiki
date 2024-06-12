@@ -22,3 +22,9 @@
 `tar -xzf elasticsearch-7.17.21-linux-x86_64.tar.gz`
 
 `cd elasticsearch-7.17.21/`
+
+* Siguiendo estos pasos deberíamos tener lista la instalación de Elasticsearch
+
+3 Levantar Elastricsearh
+
+* Para levantaar el servicio de Elasticsearch debemos correr el siguiente comando: `./bin/elasticsearch`
