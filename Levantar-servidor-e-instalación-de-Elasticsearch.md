@@ -34,6 +34,6 @@ Instalación Elasticsearh
 
 ***
 
-Levantar Elastricsearh
+Levantar Servicio de Elastricsearh
 
 * Para levantaar el servicio de Elasticsearch debemos correr el siguiente comando: `./bin/elasticsearch`
