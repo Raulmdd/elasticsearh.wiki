@@ -31,9 +31,3 @@ Instalación Elasticsearh
 `cd elasticsearch-7.17.21/`
 
 * Siguiendo estos pasos deberíamos tener lista la instalación de Elasticsearch
-
-***
-
-Levantar Servicio de Elastricsearh
-
-* Para levantaar el servicio de Elasticsearch debemos correr el siguiente comando: `./bin/elasticsearch`
