@@ -6,8 +6,23 @@
 * si todo es correcto, se inicia el servidor y podrás ver en tu terminal el root, ejemplo: `ubuntu@TUIP`
 * _Opcional_ : _generar carpeta en donde se guardara Elasticsearch, sino se generan guardara en la raiz_
 
-## 2 instalación de Elasticsearch
-* Ya dentro del servidor, es necesario correr los siguientes comandos
+## 2 instalación JAVA y Elasticsearch
+
+***
+Instalación Java
+
+* como primera instancia necesitamos instalar JAVA ya que elasticsearch funciona con Lucene.
+
+`sudo apt install -y default-jdk`
+
+* Verificar version instalada
+
+`javac --version`
+
+***
+Instalación Elasticsearh
+
+* Debemos correr los siguientes comandos:
 
 `wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.17.21-linux-x86_64.tar.gz`
 
