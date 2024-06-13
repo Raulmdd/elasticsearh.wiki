@@ -1,9 +1,6 @@
-# Instalación Elasticsearch Ubuntu
+# Instalación Elasticsearch y JAVA - Ubuntu
 
-## 1 instalación JAVA y Elasticsearch
-
-***
-Instalación Java
+Instalación JAVA
 
 * como primera instancia necesitamos instalar JAVA ya que elasticsearch funciona con Lucene.
 
@@ -14,6 +11,7 @@ Instalación Java
 `javac --version`
 
 ***
+
 Instalación Elasticsearh
 
 * Debemos correr los siguientes comandos:
@@ -34,6 +32,8 @@ Instalación Elasticsearh
 
 * Siguiendo estos pasos deberíamos tener lista la instalación de Elasticsearch
 
-2 Levantar Elastricsearh
+***
+
+Levantar Elastricsearh
 
 * Para levantaar el servicio de Elasticsearch debemos correr el siguiente comando: `./bin/elasticsearch`
