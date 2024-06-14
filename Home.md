@@ -16,7 +16,7 @@ Instalacion ELASTICSEARCH
 
 Instalación KIBANA
 
-* Instalación de [[Kibana](https://github.com/Raulmdd/elasticsearh/wiki/_new)]
+* Instalación de [[Kibana](https://github.com/Raulmdd/elasticsearh/wiki/Kibana)]
 
 ***
 
