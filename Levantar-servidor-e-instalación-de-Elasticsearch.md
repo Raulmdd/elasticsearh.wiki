@@ -4,6 +4,10 @@ Instalación JAVA
 
 * Como primera instancia necesitamos instalar JAVA ya que elasticsearch funciona con Lucene.
 
+```bash
+sudo apt install -y default-jdk 
+```
+
 `sudo apt install -y default-jdk`
 
 * Verificar version instalada
