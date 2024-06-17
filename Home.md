@@ -1,4 +1,4 @@
-# Welcome to the elasticsearh wiki!
+# Welcome to the elasticsearch wiki!
 
 ***
 
