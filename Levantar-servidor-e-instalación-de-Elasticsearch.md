@@ -35,3 +35,7 @@ Instalación Elasticsearh
 `cd elasticsearch-7.17.21/`
 
 * Siguiendo estos pasos deberíamos tener lista la instalación de Elasticsearch
+
+* Como último paso levantamos elasticseacrh
+
+`./bin/elasticsearch`
