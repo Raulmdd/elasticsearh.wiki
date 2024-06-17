@@ -21,3 +21,9 @@ Instalación KIBANA
 Configuración de KIBANA y ELASTICSEARCH
 
 * Configuración [[Kibana y Elasticksearch](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Kibana-y-Elisticsearch)]
+
+***
+
+Instalación y configuración de Logstash
+
+* Instalación y configuración [[Logstash](https://github.com/Raulmdd/elasticsearh/wiki/Instalaci%C3%B3n-de-Logstash)]
