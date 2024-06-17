@@ -10,8 +10,6 @@ Servidor
 Instalacion ELASTICSEARCH
 * Instalación de [[Elasticsearch y JAVA en servidor Ubuntu](https://github.com/Raulmdd/elasticsearh/wiki/Levantar-servidor-e-instalaci%C3%B3n-de-Elasticsearch)]
 
-* Levantar [[servicio de Elasticsearch](https://github.com/Raulmdd/elasticsearh/wiki/Levantar-servicio-de-Elasticsearch)]
-
 ***
 
 Instalación KIBANA
