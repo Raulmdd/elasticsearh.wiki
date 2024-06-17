@@ -78,3 +78,10 @@ sudo systemctl restart logstash
 
 
 ### OPCIONAL _SI TU SERVIDOR ESTA CONFIGURADO CON MENOS DE 8GB DE RAM_ (PRUEBAS)
+
+Configurar tu archivo `java.options` para minimizar o maximizar la memoria, en nuestro caso vamos a minimizar de 4gb a 1gb ajustando los parámetros -Xms y -Xmx
+
+```bash
+-Xms1g
+-Xmx1g
+```
