@@ -30,7 +30,7 @@ Instalación Elasticsearh
 ```bash
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-8.14.1-linux-x86_64.tar.gz
 ```
-Descargar archivo sh512
+* Descargar archivo sh512
 
 ```bash
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-8.14.1-linux-x86_64.tar.gz.sha512
