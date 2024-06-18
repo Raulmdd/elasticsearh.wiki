@@ -8,10 +8,6 @@ Instalación JAVA
 sudo apt install -y default-jdk 
 ```
 
-```bash
-sudo apt install -y default-jdk
-```
-
 * Verificar version instalada
 
 ```bash
