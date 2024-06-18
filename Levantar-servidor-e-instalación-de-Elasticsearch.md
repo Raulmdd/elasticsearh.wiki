@@ -11,7 +11,7 @@ sudo apt install -y default-jdk
 * Verificar version instalada
 
 ```bash
-javac --version
+java --version
 ```
 
 ***
