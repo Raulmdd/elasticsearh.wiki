@@ -31,13 +31,18 @@ Instalación y configuración de Logstash
 
 ***
 
-Instalación de Beats [[Beats](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-de-Filebeat-y-Metricbeat)]
+Instalación de Beats
+
+* Instalación de Beats [[Beats](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-de-Filebeat-y-Metricbeat)]
 
 ***
 
+Configuración puerto _TCP_ en _Filebeat_
 
 * Configuración puerto _TCP_ en _Filebeat_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
 
 ***
+
+Configuración Logstash
 
 * Configuración Logstash para recibir datos de _Filebeat_ [[Config. Logstas - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Logstash-%E2%80%90-Filebeat)]
