@@ -31,7 +31,7 @@ Instalación y configuración de Logstash
 
 ***
 
-Configuración de Beats
+Instalación de Beats [[Beats](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-de-Filebeat-y-Metricbeat)]
 
 ***
 
