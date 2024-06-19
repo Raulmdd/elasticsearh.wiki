@@ -26,10 +26,18 @@ Se abrira el archivo y ubicamos el Filebeat inputs, agregaremos los siguientes d
 
 ***
 
-### El envio de datos recibidos, en este caso, será a `Logstas` por lo que es importante modificar el `Output` del mismo archivo `filebeat.yml` por lo cual ubicamos Elasticsearch Ouyput y comentamos las lineas:
+### El envio de datos recibidos, en este caso, será a `Filebeat` por lo que es importante modificar el `Output` del mismo archivo `filebeat.yml` por lo cual ubicamos Elasticsearch Output y comentamos las lineas:
 
 ```bash
   #output.elasticsearch:
   # Array of hosts to connect to.
   # hosts: ["localhost:9200"]
+```
+
+Localizamos Filebeat output y descomentamos las lineas:
+
+```bash
+  output.logstash:
+  # The Logstash hosts
+  hosts: ["localhost:5044"]
 ```
