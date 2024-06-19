@@ -1,4 +1,4 @@
-### Configuración para recibir datos (input) Filebeat puerto TCP
+# Configuración para recibir datos (input) Filebeat puerto TCP
 
 Desde raíz de nuestro servidor ubicamos el archivo `filebeat.yml` con el siguiente comando:
 
@@ -21,4 +21,15 @@ Se abrira el archivo y ubicamos el Filebeat inputs, agregaremos los siguientes d
   url: "/"
   response_code: 200
   response_body: '{"status": "ok"}'
+```
+
+
+***
+
+### El envio de datos recibidos, en este caso, será a `Logstas` por lo que es importante modificar el `Output` del mismo archivo `filebeat.yml` por lo cual ubicamos Elasticsearch Ouyput y comentamos las lineas:
+
+```bash
+  #output.elasticsearch:
+  # Array of hosts to connect to.
+  # hosts: ["localhost:9200"]
 ```
