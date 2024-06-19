@@ -31,4 +31,8 @@ Instalación y configuración de Logstash
 
 ***
 
-Configuración puerto _TCP_ en _Filebeat_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
+* Configuración puerto _TCP_ en _Filebeat_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
+
+***
+
+* Configuración Logstash para recibir datos de _Filebeat_ 
