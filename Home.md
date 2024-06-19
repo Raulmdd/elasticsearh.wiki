@@ -27,3 +27,8 @@ Configuración de KIBANA y ELASTICSEARCH
 Instalación y configuración de Logstash
 
 * Instalación y configuración [[Logstash](https://github.com/Raulmdd/elasticsearh/wiki/Instalaci%C3%B3n-de-Logstash)]
+
+
+***
+
+Configuración puerto _TCP_ en _Filebeat_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
