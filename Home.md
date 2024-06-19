@@ -35,4 +35,4 @@ Instalación y configuración de Logstash
 
 ***
 
-* Configuración Logstash para recibir datos de _Filebeat_ 
+* Configuración Logstash para recibir datos de _Filebeat_ [[Config. Logstas - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Logstash-%E2%80%90-Filebeat)]
