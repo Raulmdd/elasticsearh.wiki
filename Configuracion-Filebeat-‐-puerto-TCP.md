@@ -41,3 +41,5 @@ Localizamos Filebeat output y descomentamos las lineas:
   # The Logstash hosts
   hosts: ["localhost:5044"]
 ```
+
+### Siguiendo estos pasos tenemos habilitado el puerto TCP y configurado para recibir datos en Filebeat.
