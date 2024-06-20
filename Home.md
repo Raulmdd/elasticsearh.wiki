@@ -43,6 +43,10 @@ Configuración puerto _TCP_ en _Filebeat_
 
 ***
 
+Configuración del puerto _UDP_ en _Filebeat_
+
+* Configuración del puerto _UDP_
+
 Configuración Logstash
 
 * Configuración Logstash para recibir datos de _Filebeat_ [[Config. Logstas - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Logstash-%E2%80%90-Filebeat)]
