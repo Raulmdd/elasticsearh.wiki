@@ -1,0 +1,41 @@
+# Configuración para recibir datos (input) Filebeat puerto UDP
+
+Desde raíz de nuestro servidor ubicamos el archivo `filebeat.yml` con el siguiente comando:
+
+```bash
+/etc/filebeat/filebeat.yml
+```
+
+A continuación editaremos el archivo:
+
+```bash
+sudo nano filebeat.yml
+````
+
+Se abrira el archivo y ubicamos el Filebeat inputs, agregaremos los siguientes datos para habilitar y lograr tener la comunicación con el puerto TCP 
+
+```bash
+-type: udp
+  enabled: true
+  host: "0.0.0.0:8001"
+```
+
+***
+
+### El envio de datos recibidos, en este caso, será a `Filebeat` por lo que es importante modificar el `Output` del mismo archivo `filebeat.yml` por lo cual ubicamos Elasticsearch Output y comentamos las lineas:
+
+```bash
+  #output.elasticsearch:
+  # Array of hosts to connect to.
+  # hosts: ["localhost:9200"]
+```
+
+Localizamos Filebeat output y descomentamos las lineas:
+
+```bash
+  output.logstash:
+  # The Logstash hosts
+  hosts: ["localhost:5044"]
+```
+
+### Siguiendo estos pasos tenemos habilitado el puerto UDP y configurado para recibir datos a Filebeat.
