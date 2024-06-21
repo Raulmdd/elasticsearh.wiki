@@ -1,12 +1,13 @@
 ### Configuración 
 
-1. Genera el token de inscripción en Elasticsearch. Dentro de `/elsticsearch-8.14.1` el comando, se generara el token que debemos meter en kibana.
+1. Para generar el token desde Elasticsearh es necesario tener corriendo el servicio. Abriremos una nueva terminal y ubicamos `/elsticsearch-8.14.1`, ahí es en donde vamos a generar el token que debemos insertar en kibana.
 
 ```bash
 ./bin/elasticsearch-create-enrollment-token -s kibana
 ```
 
-2. Una vez generado el token lo insertaremos en donde se encuentra el archivo `/kibana-8-14-1` con el siguiente comando:
+2. Una vez generado el token lo guardamos en bloc de notas o un lugar al cual podamos acceder al el.
+Posteriormente entramos al archivo `/kibana-8-14-1` e insertamos el siguiente comando y remplazamos por nuestro Token:
 
 ```bash
 ./bin/kibana-setup --enrollment-token <TOKEN_GENERADO>
