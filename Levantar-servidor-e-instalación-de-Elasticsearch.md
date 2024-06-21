@@ -45,16 +45,17 @@ shasum -a 512 -c elasticsearch-7.17.21-linux-x86_64.tar.gz.sha512
 * Este directorio se conoce como `$ES_HOME`
 
 ```bash
-tar -xzf elasticsearch-7.17.21-linux-x86_64.tar.gz
+tar -xzf elasticsearch-8.14.1-linux-x86_64.tar.gz
 ```
 
 ```bash
-cd elasticsearch-7.17.21/
+cd elasticsearch-8.14.1/
 ```
 
 * Siguiendo estos pasos deberíamos tener lista la instalación de Elasticsearch
 
 * Como último paso levantamos elasticseacrh
+
 ```bash
 ./bin/elasticsearch
 ```
