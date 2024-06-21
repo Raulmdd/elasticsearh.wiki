@@ -25,7 +25,7 @@ java --version
 
 Instalación Elasticsearh
 
-* Debemos correr los siguientes comandos:
+* Para hacer la instalación debemos correr los siguientes comandos:
 
 ```bash
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-8.14.1-linux-x86_64.tar.gz
