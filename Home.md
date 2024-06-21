@@ -18,7 +18,7 @@ Instalación KIBANA
 
 ***
 
-Configuración de KIBANA y ELASTICSEARCH
+Configuración de Token ELASTICSEARCH y KIBANA
 
 * Configuración [[Kibana y Elasticksearch](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Kibana-y-Elisticsearch)]
 
