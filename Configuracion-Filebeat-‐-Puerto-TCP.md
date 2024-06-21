@@ -15,14 +15,10 @@ sudo nano filebeat.yml
 Se abrira el archivo y ubicamos el Filebeat inputs, agregaremos los siguientes datos para habilitar y lograr tener la comunicación con el puerto TCP 
 
 ```bash
+- type: udp
   enabled: true
-  listen_address: 0.0.0.0
-  listen_port: 8000
-  url: "/"
-  response_code: 200
-  response_body: '{"status": "ok"}'
+  host: "0.0.0.0:8001"
 ```
-
 
 ***
 
