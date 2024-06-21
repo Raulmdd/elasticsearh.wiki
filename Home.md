@@ -24,29 +24,29 @@ Configuración de Token ELASTICSEARCH y KIBANA
 
 ***
 
-Instalación y configuración de Logstash
+Instalación y configuración de LOGSTASH
 
 * Instalación y configuración [[Logstash](https://github.com/Raulmdd/elasticsearh/wiki/Instalaci%C3%B3n-de-Logstash)]
 
 
 ***
 
-Instalación de Beats
+Instalación de BEATS
 
 * Instalación de Beats [[Beats](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-de-Filebeat-y-Metricbeat)]
 
 ***
 
-Configuración puerto _TCP_ en _Filebeat_
+Configuración puerto _TCP_ en _FILEBEAT_
 
-* Configuración puerto _TCP_ en _Filebeat_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
+* Configuración puerto _TCP_ en _FILEBEAT_ para recibir datos  [[Config. TCP - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuracion-Filebeat-%E2%80%90-Puerto-TCP)]
 
 ***
 
-Configuración del puerto _UDP_ en _Filebeat_
+Configuración del puerto _UDP_ en _FILEBEAT_
 
 * Configuración del puerto _UDP_ [[Config. UDP -Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-del-puerto-UDP)]
 
-Configuración Logstash
+Configuración LOGSTASH
 
 * Configuración Logstash para recibir datos de _Filebeat_ [[Config. Logstas - Filebeat](https://github.com/Raulmdd/elasticsearh/wiki/Configuraci%C3%B3n-Logstash-%E2%80%90-Filebeat)]
