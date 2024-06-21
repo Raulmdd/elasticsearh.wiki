@@ -1,4 +1,6 @@
-### Configuración 
+### Configuración
+
+## Token
 
 1. Para generar el token desde Elasticsearh es necesario tener corriendo el servicio. Abriremos una nueva terminal y ubicamos `/elsticsearch-8.14.1`, ahí es en donde vamos a generar el token que debemos insertar en kibana.
 
